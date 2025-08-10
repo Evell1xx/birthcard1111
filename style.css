@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #fceabb, #f8b500);
+    overflow: hidden;
+}
+
+.hidden {
+    display: none;
+}
+
+#start-screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gift {
+    position: relative;
+    width: 150px;
+    height: 150px;
+}
+
+.gift-box {
+    width: 150px;
+    height: 100px;
+    background: red;
+    position: absolute;
+    bottom: 0;
+    border-radius: 5px;
+}
+
+.gift-lid {
+    width: 150px;
+    height: 30px;
+    background: darkred;
+    position: absolute;
+    top: 0;
+    border-radius: 5px;
+}
+
+.gift-button {
+    position: absolute;
+    top: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 40px;
+    background: gold;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+#card-screen {
+    text-align: center;
+    padding-top: 50px;
+}
+
+.decoration {
+    height: 50px;
+    background: repeating-linear-gradient(45deg, pink, pink 10px, yellow 10px, yellow 20px);
+}
+
+.cake {
+    width: 200px;
+    height: 150px;
+    margin: 50px auto;
+    background: #ff9999;
+    border-radius: 10px;
+    position: relative;
+}
+
+.cake::before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 20px;
+    background: #ffcc99;
+    border-radius: 5px;
+}
